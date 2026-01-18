@@ -1,0 +1,92 @@
+{
+  "hero": {
+    "badge": "Contact",
+    "title": "Start a project with Nuvetic",
+    "subtitle": "Tell us what you're building. We'll recommend the best approach, scope, and next steps—without fluff.",
+    "trustPills": ["NDA available", "Security-first mindset", "Clear milestones", "Response within 24 hours"]
+  },
+  "form": {
+    "title": "Project inquiry",
+    "subtitle": "Share the basics. The more context you provide, the faster we can propose a clear plan.",
+    "estimateLabel": "~2 minutes",
+    "submitText": "Send Inquiry",
+    "disclaimer": "By submitting, you agree we may contact you about this request. We do not sell data. NDA available on request.",
+    "placeholders": {
+      "firstName": "Jane",
+      "lastName": "Doe",
+      "email": "jane@company.com",
+      "company": "Acme Inc.",
+      "goals": "What are you building? Who is it for? What does success look like? Any constraints (security/compliance/performance) or existing systems?",
+      "links": "https://figma.com/...  https://docs.google.com/...  https://yourapp.com"
+    },
+    "selects": {
+      "projectTypes": [
+        "Web App",
+        "Mobile App",
+        "Desktop App",
+        "SaaS Platform",
+        "AI Chatbot / RAG",
+        "Automation",
+        "Security Review",
+        "Other"
+      ],
+      "timelines": ["ASAP", "2–4 weeks", "1–2 months", "3–6 months", "Not sure yet"],
+      "budgets": ["<$25k", "$25k – $50k", "$50k – $100k", "$100k+", "Not sure yet"],
+      "defaults": {
+        "projectType": "Web App",
+        "timeline": "2–4 weeks",
+        "budget": "$25k – $50k"
+      }
+    }
+  },
+  "rightColumn": {
+    "bookingCard": {
+      "eyebrow": "Fastest option",
+      "title": "Prefer a quick call?",
+      "subtitle": "Book a 20–30 minute discovery call. We'll map your goal → scope → next steps.",
+      "buttonTitle": "Book Discovery Call",
+      "buttonSubtitle": "Choose a slot that fits your timezone",
+      "note": "If you don't see a slot, send the form—we'll propose times."
+    },
+    "nextSteps": {
+      "title": "What happens next",
+      "subtitle": "A simple, professional process from first contact to plan.",
+      "items": [
+        { 
+          "id": 1, 
+          "title": "We review your request", 
+          "desc": "A lead engineer evaluates scope, constraints, and feasibility.", 
+          "icon": "FileText" 
+        },
+        { 
+          "id": 2, 
+          "title": "A 20–30 min discovery call", 
+          "desc": "We clarify goals, timelines, and technical requirements.", 
+          "icon": "Calendar" 
+        },
+        { 
+          "id": 3, 
+          "title": "You get a plan", 
+          "desc": "Timeline, milestones, and a delivery approach tailored to your product.", 
+          "icon": "CheckCircle2" 
+        }
+      ],
+      "responseTimeLabel": "Response time",
+      "responseTimeText": "We typically respond within 24 hours."
+    },
+    "contactCard": {
+      "title": "Contact",
+      "subtitle": "Reach us directly if you prefer email.",
+      "email": "hello@nuvetic.com",
+      "phone": "Available on request",
+      "location": "Remote worldwide",
+      "tags": ["Web Apps", "Mobile", "AI", "Automation", "SaaS", "Security"],
+      "buttonText": "Explore Services"
+    },
+    "clientNote": {
+      "title": "For startups and enterprise teams",
+      "subtitle": "We adapt to your workflow—whether you need a full build, a focused sprint, or technical leadership."
+    }
+  },
+  "bottomNote": "Security-sensitive project? We can start under NDA and follow a secure discovery process."
+}

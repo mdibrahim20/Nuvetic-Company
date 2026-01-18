@@ -1,0 +1,129 @@
+{
+  "hero": {
+    "badge": "Insights & Engineering Blog",
+    "title": "Built Different: Engineering Insights from the Trenches",
+    "subtitle": "Real-world patterns, proven frameworks, and battle-tested strategies for building resilient, scalable systems. No fluff, just engineering.",
+    "buttons": {
+      "primary": {
+        "show": true,
+        "text": "Get Custom Strategy"
+      },
+      "secondary": {
+        "show": true,
+        "text": "View Our Work"
+      }
+    }
+  },
+  "tracks": [
+    {
+      "id": 1,
+      "title": "The AI Stack",
+      "description": "RAG pipelines, embeddings, vector stores, and production-grade AI systems",
+      "icon": "Cpu",
+      "items": [
+        "RAG Architecture Patterns",
+        "Building Vector Stores",
+        "LLM Fine-tuning Best Practices",
+        "Prompt Engineering at Scale"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Security & Compliance",
+      "description": "OWASP, GDPR, SOC2, and bulletproof authentication systems",
+      "icon": "Shield",
+      "items": [
+        "OWASP Top 10 Deep Dives",
+        "SOC2 Compliance Checklist",
+        "Zero-Trust Architecture",
+        "Advanced Auth Patterns"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Modern Infrastructure",
+      "description": "Cloud-native, Kubernetes, CI/CD, and scalable deployment patterns",
+      "icon": "Layers",
+      "items": [
+        "Kubernetes Production Patterns",
+        "Multi-Cloud Strategy",
+        "CI/CD Pipeline Design",
+        "Infrastructure as Code"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "slug": "building-production-rag-pipeline",
+      "title": "Building a Production RAG Pipeline: Lessons from 10M+ Queries",
+      "category": "AI Engineering",
+      "date": "Jan 14, 2025",
+      "readTime": "12 min",
+      "excerpt": "How we scaled a RAG system to handle millions of queries daily while maintaining sub-200ms latency and high accuracy.",
+      "icon": "Cpu",
+      "badge": "Featured",
+      "featured": true,
+      "image": "",
+      "content": "<h3>The Challenge</h3><p>When we started building our RAG pipeline, we thought it would be straightforward: embed documents, store vectors, query them. We were wrong.</p><h3>Architecture Overview</h3><p>Our final architecture uses:</p><ul><li>Pinecone for vector storage with 1536-dimensional embeddings</li><li>OpenAI's text-embedding-ada-002 for vectorization</li><li>Custom chunking strategy: 512 tokens with 50-token overlap</li><li>Hybrid search combining semantic + keyword matching</li></ul><h3>Key Learnings</h3><p><strong>1. Chunking Matters More Than You Think</strong></p><p>We started with naive sentence-based chunking. Accuracy was terrible. We moved to a semantic chunking strategy that preserved context across boundaries. Accuracy jumped 40%.</p><p><strong>2. Metadata is Your Secret Weapon</strong></p><p>Store everything: timestamps, source URLs, confidence scores, version numbers. You'll need them for debugging and improving retrieval quality.</p><p><strong>3. Hybrid Search > Pure Vector Search</strong></p><p>Adding keyword search alongside vector similarity improved our recall by 25%. Some queries are just better served by exact matches.</p><h3>Production Metrics</h3><p>After 6 months in production:</p><ul><li>10M+ queries processed</li><li>Average latency: 187ms (p95: 340ms)</li><li>Accuracy (judged by users): 89%</li><li>Cost per query: $0.003</li></ul><h3>What We'd Do Differently</h3><p>If we could start over, we'd invest more time in evaluation frameworks upfront. We built ours after launch, which made it hard to measure improvements objectively.</p>"
+    },
+    {
+      "id": 2,
+      "slug": "zero-trust-architecture-guide",
+      "title": "Zero-Trust Architecture: From Buzzword to Battle-Tested Reality",
+      "category": "Security",
+      "date": "Jan 10, 2025",
+      "readTime": "10 min",
+      "excerpt": "A practical guide to implementing zero-trust principles in modern web applications, based on real production deployments.",
+      "icon": "Shield",
+      "badge": "Security",
+      "featured": false,
+      "image": "",
+      "content": "<h3>What is Zero-Trust?</h3><p>\"Never trust, always verify.\" That's the core principle. Unlike traditional security models that trust everything inside the network perimeter, zero-trust assumes breach and verifies every request.</p><h3>Core Components</h3><p><strong>1. Identity & Access Management</strong></p><ul><li>Multi-factor authentication (MFA) everywhere</li><li>Role-based access control (RBAC) with least privilege</li><li>Just-in-time access provisioning</li></ul><p><strong>2. Micro-Segmentation</strong></p><p>We isolate every service, every database, every resource. A compromised web server can't access the database directly.</p><p><strong>3. Continuous Monitoring</strong></p><p>Every request is logged, analyzed, and scored for anomalies. We use machine learning to detect unusual patterns.</p><h3>Implementation Steps</h3><ol><li>Audit current access patterns</li><li>Implement identity-aware proxies</li><li>Deploy network segmentation</li><li>Enable comprehensive logging</li><li>Roll out gradually (start with non-critical services)</li></ol><h3>Real-World Results</h3><p>After implementing zero-trust across our infrastructure:</p><ul><li>Reduced attack surface by 70%</li><li>Detected and stopped 3 attempted breaches in first 6 months</li><li>Average incident response time: down from 4 hours to 20 minutes</li></ul>"
+    },
+    {
+      "id": 3,
+      "slug": "kubernetes-production-checklist",
+      "title": "Kubernetes Production Checklist: 47 Things We Learned the Hard Way",
+      "category": "Infrastructure",
+      "date": "Jan 7, 2025",
+      "readTime": "15 min",
+      "excerpt": "A comprehensive checklist covering security, monitoring, networking, and operational best practices for running Kubernetes in production.",
+      "icon": "Layers",
+      "badge": "DevOps",
+      "featured": false,
+      "image": "",
+      "content": "<h3>Introduction</h3><p>Running Kubernetes in production is hard. Really hard. Here's everything we wish we knew before our first production deployment.</p><h3>Security Checklist</h3><ul><li>✅ Enable RBAC and restrict cluster-admin access</li><li>✅ Use Pod Security Policies (or Pod Security Admission)</li><li>✅ Encrypt secrets at rest (KMS integration)</li><li>✅ Network policies for all namespaces</li><li>✅ Regular security scanning of images</li></ul><h3>High Availability</h3><p><strong>Control Plane:</strong></p><ul><li>Multi-AZ deployment for master nodes</li><li>Automated backups of etcd every 6 hours</li><li>Tested disaster recovery procedures</li></ul><p><strong>Workloads:</strong></p><ul><li>Pod Disruption Budgets for all critical services</li><li>Anti-affinity rules to spread pods across nodes</li><li>Health checks (liveness + readiness probes)</li></ul><h3>Monitoring & Observability</h3><p>We use:</p><ul><li>Prometheus for metrics</li><li>Grafana for dashboards</li><li>Loki for log aggregation</li><li>Jaeger for distributed tracing</li></ul><h3>Networking</h3><p>Lessons learned:</p><ul><li>Use a CNI plugin with network policy support (we use Calico)</li><li>Implement service mesh for complex microservices (Istio/Linkerd)</li><li>Monitor DNS performance (CoreDNS can be a bottleneck)</li></ul><h3>Biggest Mistakes</h3><ol><li><strong>Not setting resource limits:</strong> One pod consumed entire node's memory</li><li><strong>Ignoring upgrade testing:</strong> Kubernetes upgrade broke critical services</li><li><strong>Over-optimizing too early:</strong> Started with complex setup; should've begun simple</li></ol>"
+    },
+    {
+      "id": 4,
+      "slug": "nextjs-performance-optimization",
+      "title": "Next.js Performance: From 3s to 300ms Load Time",
+      "category": "Frontend",
+      "date": "Jan 3, 2025",
+      "readTime": "8 min",
+      "excerpt": "How we optimized a Next.js application to achieve sub-second load times through strategic code splitting, caching, and rendering techniques.",
+      "icon": "TrendingUp",
+      "badge": "Performance",
+      "featured": false,
+      "image": "",
+      "content": "<h3>The Starting Point</h3><p>Initial metrics:</p><ul><li>First Contentful Paint: 3.2s</li><li>Time to Interactive: 4.8s</li><li>Lighthouse Score: 42/100</li></ul><h3>Optimization Strategy</h3><p><strong>1. Image Optimization</strong></p><p>Switched to Next.js Image component with automatic WebP conversion and lazy loading. Result: 60% reduction in image bytes.</p><p><strong>2. Code Splitting</strong></p><p>Used dynamic imports for heavy components:</p><pre><code>const HeavyChart = dynamic(() => import('./HeavyChart'), {\n  loading: () => &lt;Skeleton />,\n  ssr: false\n});</code></pre><p><strong>3. React Server Components</strong></p><p>Moved data-fetching to server components. Reduced client-side JavaScript by 200KB.</p><p><strong>4. Caching Strategy</strong></p><ul><li>Static generation for marketing pages</li><li>Incremental Static Regeneration (ISR) for content pages</li><li>Client-side SWR for user-specific data</li></ul><h3>Final Metrics</h3><ul><li>First Contentful Paint: 0.3s (10x improvement)</li><li>Time to Interactive: 0.8s (6x improvement)</li><li>Lighthouse Score: 96/100</li></ul><h3>Tools We Used</h3><ul><li>Next.js built-in analytics</li><li>Vercel Speed Insights</li><li>Chrome DevTools Performance tab</li><li>WebPageTest for real-world testing</li></ul>"
+    }
+  ],
+  "newsletter": {
+    "title": "Engineering Insights Newsletter",
+    "description": "Get weekly deep dives on AI, security, and infrastructure. No marketing fluff, just engineering.",
+    "placeholder": "your.email@company.com",
+    "buttonText": "Subscribe",
+    "footer": "Unsubscribe anytime. No spam, ever. ~5,000 engineers subscribed."
+  },
+  "cta": {
+    "badge": "Need Help?",
+    "heading": "We build this stuff for clients every day. Let's talk about your challenge.",
+    "buttonText": "Book Strategy Call"
+  },
+  "bottomCta": {
+    "text": "Want to discuss your specific engineering challenge? We love solving hard problems.",
+    "buttonText": "Let's Talk"
+  }
+}

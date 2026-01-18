@@ -1,0 +1,77 @@
+{
+  "ui": {
+    "brand": {
+      "avatarLetter": "N",
+      "name": "Nuvetic Assistant",
+      "statusText": "Online",
+      "statusDot": true
+    },
+    "toggleButton": {
+      "show": true
+    },
+    "window": {
+      "width": 400,
+      "height": 520
+    },
+    "theme": {
+      "headerGradient": "from-indigo-900/50 to-purple-900/50",
+      "accentGradient": "from-indigo-600 to-purple-600"
+    },
+    "labels": {
+      "inputPlaceholder": "Type your message...",
+      "typingLabel": "Typing...",
+      "closeAria": "Close",
+      "sendAria": "Send"
+    }
+  },
+  "behavior": {
+    "showTypingIndicator": true,
+    "typingDelayMs": 900
+  },
+  "onboarding": {
+    "welcomeMessage": "Hi there! Looking to build scalable software? 👋",
+    "quickReplies": [
+      "Web App",
+      "AI / RAG",
+      "Security Review",
+      "Pricing",
+      "Timeline"
+    ]
+  },
+  "playbooks": [
+    {
+      "id": "pricing",
+      "title": "Pricing",
+      "keywords": ["price", "pricing", "cost", "budget", "rate"],
+      "responses": [
+        "We typically scope work into clear milestones and pricing depends on complexity, security/compliance, and timeline.",
+        "If you share your rough timeline + budget range, I can recommend the best approach."
+      ],
+      "quickReplies": ["<$25k", "$25k–$50k", "$50k–$100k", "$100k+", "Not sure"]
+    },
+    {
+      "id": "timeline",
+      "title": "Timeline",
+      "keywords": ["timeline", "asap", "weeks", "months", "deadline"],
+      "responses": [
+        "Got it — timelines usually depend on scope and integrations.",
+        "What's your target launch window?"
+      ],
+      "quickReplies": ["ASAP", "2–4 weeks", "1–2 months", "3–6 months", "Not sure"]
+    },
+    {
+      "id": "services",
+      "title": "Services",
+      "keywords": ["services", "what do you do", "help with", "build"],
+      "responses": [
+        "We help teams ship high-quality products: web/mobile apps, SaaS platforms, AI/RAG, automation, and security reviews.",
+        "What are you building right now?"
+      ],
+      "quickReplies": ["Web App", "SaaS", "AI / RAG", "Automation", "Security"]
+    }
+  ],
+  "ctas": {
+    "primary": { "label": "Book Discovery Call", "action": "CONTACT" },
+    "secondary": { "label": "Explore Work", "action": "WORK" }
+  }
+}

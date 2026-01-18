@@ -1,0 +1,96 @@
+{
+  "hero": {
+    "badge": "Engineering services",
+    "heading": {
+      "line1": "Build secure, scalable software",
+      "line2": "with a disciplined team",
+      "gradient": true
+    },
+    "description": "Web, mobile, desktop, AI, automation, and security—delivered with clear milestones, measurable quality, and production discipline.",
+    "buttons": {
+      "primary": { "text": "Book a Strategy Call", "show": true },
+      "secondary": { "text": "View Case Studies", "show": true }
+    },
+    "trustPills": [
+      { "icon": "BadgeCheck", "text": "NDA available" },
+      { "icon": "Shield", "text": "Secure SDLC baseline" },
+      { "icon": "CheckCircle2", "text": "Production-ready delivery" },
+      { "icon": "Lock", "text": "Privacy-first approach" }
+    ]
+  },
+  "categories": [
+    {
+      "id": "product",
+      "badge": "Product Engineering",
+      "title": "Core Product Systems",
+      "description": "Web, mobile, desktop, and SaaS platforms designed for performance, maintainability, and clean scale.",
+      "icon": "Boxes",
+      "services": [
+        {
+          "id": "web",
+          "icon": "Globe",
+          "title": "Web Applications",
+          "description": "Dashboards, portals, marketplaces, internal tools, and PWAs built for speed and reliability.",
+          "quality": [
+            "Core Web Vitals focus",
+            "Role-based access + audit logs",
+            "API-first architecture"
+          ],
+          "deliverables": [
+            "Frontend + backend delivery",
+            "Admin & operations panels",
+            "CI/CD + monitoring baseline"
+          ],
+          "tags": ["Next.js", "Nuxt", "APIs", "PostgreSQL", "Cloud"],
+          "metrics": [
+            { "label": "Typical timeline", "value": "4–10 weeks" },
+            { "label": "Best for", "value": "SaaS, dashboards, portals" }
+          ]
+        }
+      ]
+    }
+  ],
+  "engagementModels": [
+    {
+      "id": "discovery",
+      "title": "Discovery Sprint",
+      "meta": "Best for: unclear scope",
+      "duration": "1–2 weeks",
+      "description": "Clarify scope, risks, architecture direction, and delivery plan—fast.",
+      "bullets": [
+        "Goals & success metrics",
+        "System design + estimates",
+        "Backlog + roadmap"
+      ]
+    }
+  ],
+  "stack": ["React", "Next.js", "Node.js", "Python", "AWS", "Docker", "Postgres"],
+  "securityBaseline": {
+    "enabled": true,
+    "badge": "Security baseline",
+    "heading": "Secure-by-default delivery",
+    "description": "We bake security into planning, architecture, CI/CD, and QA—so products stay stable and resilient as they scale.",
+    "tags": ["Threat modeling", "OWASP controls", "Code review", "Security checks in CI"],
+    "buttons": {
+      "primary": { "text": "Security Review Call", "show": true },
+      "secondary": { "text": "Our Process", "show": true }
+    }
+  },
+  "faqs": [
+    {
+      "id": "size",
+      "question": "What size projects do you take?",
+      "answer": "Small MVPs to larger systems. If the problem needs careful engineering and clean delivery, we're a fit."
+    }
+  ],
+  "finalCta": {
+    "badge": "Next step",
+    "heading": "Not sure what you need?",
+    "description": "Start with a Discovery Sprint. We'll clarify scope, architecture, timeline, and a realistic delivery plan—so you don't waste budget.",
+    "buttons": {
+      "primary": { "text": "Start Discovery", "show": true },
+      "secondary": { "text": "View Portfolio", "show": true }
+    },
+    "footer": "No obligation • We reply within 24 hours • NDA available"
+  }
+}
